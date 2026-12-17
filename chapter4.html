@@ -501,7 +501,7 @@ Reflection →
 <div id="footer"></div>
 
 <script>
-fetch("footer.html")
+fetch("footer.html?v=20261217-2", { cache: "no-store" })
 .then(response => response.text())
 .then(data => {
 document.getElementById("footer").innerHTML = data;
