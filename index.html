@@ -73,36 +73,34 @@ opacity:.7;
 /* HERO */
 
 .hero{
-position:relative;
-isolation:isolate;
 width:calc(100% - 48px);
 max-width:1160px;
-min-height:clamp(410px,48vw,590px);
-margin:88px auto 0;
-border:1px solid rgba(215,180,122,.5);
-border-radius:18px;
-overflow:hidden;
-background:url('749BA8C4-83BD-4790-8FD5-36473EE610D2.png') center/cover no-repeat;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-padding:76px 28px;
-box-shadow:0 18px 48px rgba(53,39,25,.2);
+min-height:0;
+margin:82px auto 0;
+padding:0;
+display:block;
+border:0;
+border-radius:0;
+background:none;
+box-shadow:none;
+overflow:visible;
 }
-.hero::before{
-content:"";
-position:absolute;
-inset:0;
-z-index:-1;
-background:linear-gradient(90deg,rgba(22,18,15,.76),rgba(22,18,15,.52) 55%,rgba(22,18,15,.34));
+.hero-content{max-width:1160px;margin:0 auto;text-shadow:none}
+.hero-art{
+display:block;
+width:100%;
+height:auto;
+max-height:clamp(320px,48vw,590px);
+object-fit:contain;
+border:1px solid rgba(142,114,84,.45);
+border-radius:14px;
+box-shadow:0 14px 34px rgba(53,39,25,.17);
 }
-.hero-content{max-width:850px;position:relative;text-shadow:0 2px 18px rgba(0,0,0,.25)}
-.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
-.hero-action{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:11px 20px;border:1px solid rgba(240,222,190,.75);border-radius:999px;color:#fff!important;background:rgba(29,25,22,.34);text-decoration:none;font-size:.76rem;letter-spacing:1.2px;text-transform:uppercase;transition:background .2s ease,transform .2s ease}
-.hero-action.primary{color:#211b14!important;background:#e2c38b;border-color:#e2c38b}
-.hero-action:hover{background:#fff;color:#211b14!important;transform:translateY(-2px)}
-@media(max-width:600px){.hero{width:calc(100% - 28px);min-height:470px;margin-top:98px;padding:62px 20px;border-radius:14px}.hero-actions{flex-direction:column;align-items:stretch}.hero-action{width:100%}}
+.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:22px auto 0}
+.hero-action{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:11px 20px;border:1px solid #8e7254;border-radius:999px;color:#4d3d2d!important;background:#fffdf9;text-decoration:none;font-size:.76rem;letter-spacing:1.2px;text-transform:uppercase;transition:background .2s ease,transform .2s ease}
+.hero-action.primary{color:#fff!important;background:#4b3a29;border-color:#4b3a29}
+.hero-action:hover{background:#e9dec9;color:#2b241d!important;transform:translateY(-2px)}
+@media(max-width:600px){.hero{width:calc(100% - 28px);margin-top:92px}.hero-art{border-radius:10px}.hero-actions{flex-direction:column;align-items:stretch;width:min(100%,360px)}.hero-action{width:100%}}
 
 .hero-subtitle{
 letter-spacing:4px;
@@ -353,29 +351,14 @@ padding:90px 20px;
 
 <!-- HERO -->
 
-<section class="hero">
-
-<div class="hero-content">
-
-<div class="hero-subtitle">
-Based on Romans 8:1
-</div>
-
-<h1>
-No Condemnation
-</h1>
-
-<div class="hero-text">
-A reflective journey through shame, grace, assurance, and the quiet freedom found in Jesus Christ.
-</div>
-
-<div class="hero-reference">
-Bradley Hobbs
-</div>
-<div class="hero-actions"><a class="hero-action primary" href="chapters.html">Read the Chapters</a><a class="hero-action" href="purpose.html">About This Book</a></div>
-
-</div>
-
+<section class="hero" aria-label="No Condemnation book banner">
+  <div class="hero-content">
+    <img class="hero-art" src="749BA8C4-83BD-4790-8FD5-36473EE610D2.png" alt="No Condemnation: a journey from shame to security, from accusation to assurance, based on Romans 8:1">
+    <div class="hero-actions">
+      <a class="hero-action primary" href="chapters.html">Read the Chapters</a>
+      <a class="hero-action" href="purpose.html">About This Book</a>
+    </div>
+  </div>
 </section>
 
 <!-- INTRO -->
